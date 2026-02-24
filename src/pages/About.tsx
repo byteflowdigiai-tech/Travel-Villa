@@ -154,8 +154,8 @@ const About = () => {
                                 <span className="font-display font-bold text-foreground text-base tracking-wide">Founder</span>
                             </div>
                             <img
-                                src="https://images.unsplash.com/photo-1524492412937-b28074a5d7da?w=500&q=80"
-                                alt="Rajasthan palace"
+                                src="https://images.unsplash.com/photo-1599661046827-dacff0c0f09a?w=500&q=80"
+                                alt="Rajasthan — Blue City, Jodhpur"
                                 className="rounded-2xl object-cover h-48 w-full mt-6 hover:scale-105 transition-transform duration-500 shadow-md"
                             />
                             <img

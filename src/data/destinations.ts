@@ -21,7 +21,7 @@ export const destinations: Destination[] = [
         name: "Rajasthan",
         state: "Rajasthan",
         tagline: "Land of Kings",
-        img: "https://images.unsplash.com/photo-1524492412937-b28074a5d7da?w=900&q=80",
+        img: "https://images.unsplash.com/photo-1599661046827-dacff0c0f09a?w=900&q=80",
         highlights: ["Palaces", "Desert Camps", "Forts", "Folk Culture"],
     },
     {
